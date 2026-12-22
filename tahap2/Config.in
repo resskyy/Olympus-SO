@@ -1,0 +1,2 @@
+source "$BR2_EXTERNAL_OLYMPUS_ROUTER_PATH/package/olympus-pktstat-mod/Config.in"
+source "$BR2_EXTERNAL_OLYMPUS_ROUTER_PATH/package/olympus-pktstat-test/Config.in"

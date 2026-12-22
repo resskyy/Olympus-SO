@@ -1,0 +1,5 @@
+config BR2_PACKAGE_OLYMPUS_PKTSTAT_MOD
+	bool "olympus-pktstat-mod"
+	depends on BR2_LINUX_KERNEL
+	help
+	  Modul kernel /proc statistik paket per protokol (TCP/UDP/ICMP).

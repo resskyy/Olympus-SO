@@ -1,0 +1,4 @@
+config BR2_PACKAGE_OLYMPUS_PKTSTAT_TEST
+	bool "olympus-pktstat-test"
+	help
+	  Program uji user space untuk membaca /proc/olympus_stats.
