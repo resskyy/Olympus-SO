@@ -1,4 +1,0 @@
-total 16528
--rw-r--r-- 1 fukazya fukazya  6644736 Des 14 23:34 bzImage
--rw-r--r-- 1 fukazya fukazya 62914560 Des 15 00:25 rootfs.ext2
--rwxr-xr-x 1 fukazya fukazya      746 Des 14 23:35 start-qemu.sh
