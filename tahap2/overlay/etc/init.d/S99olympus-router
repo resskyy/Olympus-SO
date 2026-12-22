@@ -1,0 +1,15 @@
+#!/bin/sh
+case "$1" in
+  start)
+    echo "[Olympus] Mengaktifkan IP forwarding & layanan router..."
+    echo 1 > /proc/sys/net/ipv4/ip_forward
+    ;;
+  stop)
+    echo "[Olympus] Menghentikan layanan router..."
+    ;;
+  *)
+    echo "Usage: $0 {start|stop}"
+    exit 1
+    ;;
+esac
+exit 0
